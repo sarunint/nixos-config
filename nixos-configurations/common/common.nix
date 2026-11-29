@@ -43,5 +43,6 @@
     ./obs-virtual-camera.nix
     ./cpak.nix
     ./tex.nix
+    ./tailscale.nix
   ];
 }
