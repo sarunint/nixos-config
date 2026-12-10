@@ -52,11 +52,11 @@
           };
           musescore-appimage = let 
             pname = "musescore-appimage";
-            version = "4.7.7";
-            buildNumber = "261109195";
+            version = "4.7.8";
+            buildNumber = "261202124";
             src = pkgs.fetchurl {
               url = "https://cdn.jsdelivr.net/musescore/v${version}/MuseScore-Studio-${version}.${buildNumber}-x86_64.AppImage";
-              hash = "sha256-hZcQWBQ1lnZIOAfOTEBR6vQ5vXI+vMqpFgYy9WwFoC0=";
+              hash = "sha256-r9RL1JFyJbbsbnAw7S6QhSUKxfM+X/YX1/nNq3tNWXk=";
             };
             appimageContents = pkgs.appimageTools.extract { inherit pname version src; };
           in
