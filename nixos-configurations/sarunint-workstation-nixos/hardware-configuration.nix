@@ -68,6 +68,12 @@
       options = [ "uid=sarunint" "gid=users" "nofail" ];
     };
 
+  fileSystems."/ssd2" = 
+    {
+      device = "/dev/disk/by-uuid/7e834347-2a9a-490f-8440-b15589655948";
+      fsType = "xfs";
+    };
+
   swapDevices =
     [ { device = "/dev/disk/by-uuid/9135cf87-24a1-4464-9586-b4967cde6e22"; }
     ];
