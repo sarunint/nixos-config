@@ -72,6 +72,7 @@
     {
       device = "/dev/disk/by-uuid/7e834347-2a9a-490f-8440-b15589655948";
       fsType = "xfs";
+      options = [ "nofail" ];
     };
 
   swapDevices =
