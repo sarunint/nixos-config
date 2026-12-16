@@ -125,11 +125,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797100969,
-        "narHash": "sha256-YAD4+Jht8Cn9Vuk3r4/Y7J9Sv8WD9yy6pWLhm0kahEY=",
+        "lastModified": 1797378017,
+        "narHash": "sha256-dZhaAmvlNbpjj6LR2npiVuqU4PYLY+WXAK7y56GfFSw=",
         "owner": "wito-dev",
         "repo": "nix-kwi",
-        "rev": "b56ca3d33606c4d012182212e2f743a66f0ac36d",
+        "rev": "e00d0060f00915643568ee0da9ed3afa0f0b24d3",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
     "kwi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797041922,
-        "narHash": "sha256-fWr7miFsMRPK2Hn6nJukMfjOhtUflbFY8NokMxWY9uw=",
+        "lastModified": 1797365865,
+        "narHash": "sha256-o/IgCNvJGa5N7BR06K05uR8zD7gEtsi+w0+3e3O+wi8=",
         "ref": "refs/heads/master",
-        "rev": "a8a75669784bb03be46500d4dce68cbee770e531",
-        "revCount": 271,
+        "rev": "829c1a80f877f20e9e24018b52ca7af3117b4054",
+        "revCount": 291,
         "type": "git",
         "url": "https://invent.kde.org/utilities/kwi.git"
       },
@@ -180,11 +180,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797189117,
+        "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
         "type": "github"
       },
       "original": {
@@ -196,11 +196,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1796961681,
-        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
+        "lastModified": 1797294582,
+        "narHash": "sha256-wh8Pnx5zmTkWtD1m51O4MbTtpV55y61KSLTyb7VQNjc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+        "rev": "30b364446a7aa3aeffd1995c318a599063e6d541",
         "type": "github"
       },
       "original": {
