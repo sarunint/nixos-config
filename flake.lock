@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796674928,
-        "narHash": "sha256-U9J5pdi1j0ONJ9pFbF1+bOfZUYTgzE9wSchmaUOoa/s=",
+        "lastModified": 1798295316,
+        "narHash": "sha256-3ZxO3Wb7+dvmXAdFdLa7M8+A2/oM0V+c/GMku31s6ww=",
         "owner": "Containerpak",
         "repo": "cpak",
-        "rev": "dfe2c0c687617b19cd0492b6ebab609ec93aab49",
+        "rev": "783c9cde474a6a96c125233555f8aeaa52a63e5d",
         "type": "github"
       },
       "original": {
@@ -125,11 +125,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797759692,
-        "narHash": "sha256-pWkIHvu/qtpKeESakXvLhXkgeB2Fheu0XF7b4l+50/E=",
+        "lastModified": 1798280867,
+        "narHash": "sha256-BNoxU0QZYIQIxR2b0Kaiu+ba9CSYPNGtrdPR0m0dhlM=",
         "owner": "wito-dev",
         "repo": "nix-kwi",
-        "rev": "f02a82a460998861497626eac8f06210e4b18c70",
+        "rev": "932817ca8fee81ace1b6d77963d70d038d5913b1",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
     "kwi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797733635,
-        "narHash": "sha256-Uy9yV+E3s2I3Stme7XZV7OJRCYF4jaq54qLWWLUSBsw=",
+        "lastModified": 1798254676,
+        "narHash": "sha256-EyStbM4Ocer1KMBPMly+SnkeepbNI9ICEwfAZcr0kLU=",
         "ref": "refs/heads/master",
-        "rev": "4717daebceaaff6c075f271d729b5238dee8b7b8",
-        "revCount": 305,
+        "rev": "063bc0e4ab6019f53f4915a4e194caf17ecfecad",
+        "revCount": 321,
         "type": "git",
         "url": "https://invent.kde.org/utilities/kwi.git"
       },
@@ -180,11 +180,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -196,11 +196,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1797783218,
-        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
+        "lastModified": 1798067562,
+        "narHash": "sha256-A6OQcR0uixYqRPYj4NhukmyBaryzfQWWkq9LRHEUMyI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
+        "rev": "90465a9eff07498f9617c2a97f2a048a421ea0e7",
         "type": "github"
       },
       "original": {
