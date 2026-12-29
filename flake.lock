@@ -125,11 +125,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798367856,
-        "narHash": "sha256-nJi0P1yBqpu0heEJT+AnWw3trmU6XQd9QFDc8ljEq64=",
+        "lastModified": 1798543730,
+        "narHash": "sha256-WTKLCKyb2yICJ8qh8qVZ47XxbGMhGgigsTwNOvsNTZ8=",
         "owner": "wito-dev",
         "repo": "nix-kwi",
-        "rev": "d472708285fe90b05161fa6692fd6c2707bb2dbc",
+        "rev": "efc57b6e922e40e71778a800bc05a9ec90485d6f",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
     "kwi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798338203,
-        "narHash": "sha256-xyd9TyJfRzAxk1HeWCo7k2owvjBi+oIZZRhhIJMRVVU=",
+        "lastModified": 1798510825,
+        "narHash": "sha256-LjCtCYynKRiRXf3wuPErMiBLuWwvAXPivrGdybYEggQ=",
         "ref": "refs/heads/master",
-        "rev": "1992b1297962d2bbde9a763e5e7a43911ce8d72e",
-        "revCount": 325,
+        "rev": "96c9d256e85a1d3a7a02b5e9fc15a660379fe52e",
+        "revCount": 356,
         "type": "git",
         "url": "https://invent.kde.org/utilities/kwi.git"
       },
@@ -180,11 +180,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
         "type": "github"
       },
       "original": {
