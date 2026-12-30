@@ -40,6 +40,7 @@
           ];
           overlays = [
             (import ./nixos-configurations/common/overlays/fwupd.nix)
+            (import ./nixos-configurations/common/overlays/rquickshare.nix)
             inputs.kwi.overlays.default
           ];
         };
