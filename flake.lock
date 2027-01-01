@@ -178,6 +178,26 @@
         "type": "github"
       }
     },
+    "line-desktop": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798526660,
+        "narHash": "sha256-wPttaZSpdwv0gguGx8QDcJtHpjqrOx0cC2EEUYTlSzc=",
+        "owner": "Premkub06",
+        "repo": "line-desktop-nix",
+        "rev": "0edee60d33586f12567a1fbe59ab5859ca2a34a9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Premkub06",
+        "repo": "line-desktop-nix",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1798585937,
@@ -260,6 +280,7 @@
         "flake-parts": "flake-parts",
         "kwi": "kwi",
         "lanzaboote": "lanzaboote",
+        "line-desktop": "line-desktop",
         "nixpkgs": "nixpkgs",
         "nixpkgs-stable": "nixpkgs-stable",
         "prism-meta": "prism-meta"

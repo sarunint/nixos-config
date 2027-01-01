@@ -51,5 +51,6 @@
     kwi
     rom
     appimage-run
+    line-desktop
   ];
 }

@@ -24,6 +24,10 @@
       url = "github:wito-dev/nix-kwi";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    line-desktop = {
+      url = "github:Premkub06/line-desktop-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = { self, flake-parts, ... } @ inputs:
@@ -42,6 +46,7 @@
             (import ./nixos-configurations/common/overlays/fwupd.nix)
             (import ./nixos-configurations/common/overlays/rquickshare.nix)
             inputs.kwi.overlays.default
+            inputs.line-desktop.overlays.default
           ];
         };
 
