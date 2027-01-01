@@ -125,11 +125,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798716271,
-        "narHash": "sha256-NBKFUzv1rorxFvc5vibSXnsYlDrx6m4puNQBDDzdZks=",
+        "lastModified": 1798803316,
+        "narHash": "sha256-QQYG5mYzQ4Qnfhk0xjya4RUj7wVVzE3h+YzJRDduMOI=",
         "owner": "wito-dev",
         "repo": "nix-kwi",
-        "rev": "00008608bbcdce9d5defd31e1e04618ba2fad0ef",
+        "rev": "a6aa509e7e6487a1234badc854f320f4825c8a67",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
     "kwi-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798684405,
-        "narHash": "sha256-MdYfpy9ouEwS8UxogBsnHpFvgzAzbLMEWe7Uaf+yPY4=",
+        "lastModified": 1798772649,
+        "narHash": "sha256-I0GL7mzWAB7GWiDWVZTU+8Nf5+5JC7RubV2IphczBSw=",
         "ref": "refs/heads/master",
-        "rev": "7d936b8e4b3b228ff6525c64b1d93c8264e1342b",
-        "revCount": 360,
+        "rev": "ec67d6966c71d157df144c0bf048302e8a35c7ae",
+        "revCount": 362,
         "type": "git",
         "url": "https://invent.kde.org/utilities/kwi.git"
       },
